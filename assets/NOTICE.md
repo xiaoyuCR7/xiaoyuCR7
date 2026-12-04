@@ -9,3 +9,4 @@ Project logos belong to their respective owners and are used only to identify th
 - FastMCP: the official FastMCP logo from [fastmcp.wiki](https://fastmcp.wiki/), recolored white for the dark icon background
 - smolagents: the mascot illustration from [huggingface/smolagents](https://github.com/huggingface/smolagents) README (mascot head crop)
 - Orca: `resources/build/icon.png` from [stablyai/orca](https://github.com/stablyai/orca)
+- DeepEval: `icon.svg` from the official [deepeval.com](https://deepeval.com/) website

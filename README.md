@@ -7,14 +7,15 @@ Building reliable agent runtimes and local-first AI tools — focusing on sandbo
 ### Contributed to
 
 <p>
-  <a href="https://github.com/langgenius/dify/pulls?q=is%3Apr+is%3Amerged+author%3AxiaoyuCR7" title="My merged PRs in Dify"><img src="./assets/contributions/dify-combined.svg" height="32" alt="Dify merged PRs"></a>
   <a href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3AxiaoyuCR7" title="My merged PRs in Orca"><img src="./assets/contributions/orca-combined.svg" height="32" alt="Orca merged PRs"></a>
+  <a href="https://github.com/langgenius/dify/pulls?q=is%3Apr+is%3Amerged+author%3AxiaoyuCR7" title="My merged PRs in Dify"><img src="./assets/contributions/dify-combined.svg" height="32" alt="Dify merged PRs"></a>
   <a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3AxiaoyuCR7" title="My merged PRs in DeerFlow"><img src="./assets/contributions/deer-flow-combined.svg" height="32" alt="DeerFlow merged PRs"></a>
   <a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+is%3Amerged+author%3AxiaoyuCR7" title="My merged PRs in AgentScope"><img src="./assets/contributions/agentscope-combined.svg" height="32" alt="AgentScope merged PRs"></a>
   <a href="https://github.com/huggingface/smolagents/pulls?q=is%3Apr+is%3Amerged+author%3AxiaoyuCR7" title="My merged PRs in smolagents"><img src="./assets/contributions/smolagents-combined.svg" height="32" alt="smolagents merged PRs"></a>
+  <a href="https://github.com/PrefectHQ/fastmcp/pulls?q=is%3Apr+is%3Amerged+author%3AxiaoyuCR7" title="My merged PRs in FastMCP (Python)"><img src="./assets/contributions/fastmcp-py-combined.svg" height="32" alt="FastMCP (Python) merged PRs"></a>
   <a href="https://github.com/confident-ai/deepeval/pulls?q=is%3Apr+is%3Amerged+author%3AxiaoyuCR7" title="My merged PRs in DeepEval"><img src="./assets/contributions/deepeval-combined.svg" height="32" alt="DeepEval merged PRs"></a>
   <a href="https://github.com/livekit/agents/pulls?q=is%3Apr+is%3Amerged+author%3AxiaoyuCR7" title="My merged PRs in LiveKit Agents"><img src="./assets/contributions/livekit-agents-combined.svg" height="32" alt="LiveKit Agents merged PRs"></a>
-  <a href="https://github.com/punkpeye/fastmcp/pulls?q=is%3Apr+is%3Amerged+author%3AxiaoyuCR7" title="My merged PRs in FastMCP"><img src="./assets/contributions/fastmcp-combined.svg" height="32" alt="FastMCP merged PRs"></a>
+  <a href="https://github.com/punkpeye/fastmcp/pulls?q=is%3Apr+is%3Amerged+author%3AxiaoyuCR7" title="My merged PRs in FastMCP (TypeScript)"><img src="./assets/contributions/fastmcp-combined.svg" height="32" alt="FastMCP (TypeScript) merged PRs"></a>
 </p>
 
 

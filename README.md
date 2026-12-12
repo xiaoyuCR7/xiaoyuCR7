@@ -1,4 +1,9 @@
-# Hi, I'm Evan.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner/banner-dark.svg">
+    <img src="./assets/banner/banner-light.svg" width="100%" alt="Hi, I'm Evan — Agent Runtimes · Sandboxing · MCP · Evals">
+  </picture>
+</p>
 
 **AI Agent Engineer · Student at University**
 

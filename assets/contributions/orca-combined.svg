@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="74" height="32" viewBox="0 0 74 32" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="32" viewBox="0 0 74 32" role="img" aria-labelledby="t"><defs><linearGradient id="gA" x1="0" y1="0" x2="32" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#24124a"/><stop offset="1" stop-color="#6a2380"/></linearGradient><linearGradient id="gB" x1="0" y1="0" x2="42" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6a2380"/><stop offset="1" stop-color="#c2255c"/></linearGradient></defs>
   <title id="t">orca contribution</title>
   <g>
-    <path d="M3 0H32V32H3Q0 32 0 29V3Q0 0 3 0Z" fill="#30363d" />
+    <path d="M3 0H32V32H3Q0 32 0 29V3Q0 0 3 0Z" fill="url(#gA)" />
   <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAABz0lEQVR42u2WPWsUURSGn7M7UUFE/MJCjRILC7GwEEtBbcRCISBEQeysQtBfIEK6iIWNjYiNIIKVrYWFlRaCRVAIpIhgJYgGP5LNY3MGl2BkZXdnm/vAcM7M3Bneee+59wwUCoVCoVD4H9RWxhl1d7/vqwYtMCLW1B3AOPA5xR4FTgACz4EvQABGxGqT7rUznlVvZH7FP7xR94zSwch4HHilBvACOAJsBg4CU+pWoAN8j4h7TToYaludSxH19Wvqgn+hMQfViAjVw8DXiFjOBfMQuJrDVoCxzD8Ac6Oovyn1Uub306ifXaa9U6fVbU1vL7XA2+pO9VwKWsn4VD2vVuufaVLkdnU283m1k+5NrhtX5QIaaPHHP+5Xaks9pV5Wj3VN6fUcM5YLKIbSGeo8xbTzqLqnSb2rHlJvpbhntbhhT92u7A4b3R9XH6iv83xBXVb3pfutobU69QlwGuiob4GXwDzwC9gPnAEuApuAm+oBYAKYiYiPajXUdmZvvFcfqXvVWXUxy6Hvmutlo74AbMn8R7YoM/8GfAKWImItP2gSmM6fhnZECKP/xapb3En18SD3uF5qcKMxdsVWRKyqE8CdnNbRO1coFAqFQqFvfgPjdNTE2ekqKQAAAABJRU5ErkJggg==" x="6" y="6" width="20" height="20" />
   </g>
   <g transform="translate(32,0)">
-    <path d="M0 0H39Q42 0 42 3V29Q42 32 39 32H0Z" fill="#30363d" />
+    <path d="M0 0H39Q42 0 42 3V29Q42 32 39 32H0Z" fill="url(#gB)" />
   <text x="4" y="21" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ffffff">Orca</text>
   </g>
 </svg>

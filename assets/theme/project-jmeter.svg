@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 128" width="880" height="128" role="img" aria-label="jmeter-ai-agent">
+  <defs>
+    <filter id="pj_ti_0_d_sh" x="-12%" y="-24%" width="124%" height="156%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="pj_ti_0_d_ob" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="32"/>
+    </filter>
+    <clipPath id="pj_ti_0_d_cl">
+      <rect x="8" y="6" width="864" height="110" rx="20"/>
+    </clipPath>
+    <linearGradient id="pj_ti_0_d_fr" x1="0" y1="6" x2="0" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.17"/>
+      <stop offset="0.52" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#e4e4e7" stop-opacity="0.09"/>
+    </linearGradient>
+    <linearGradient id="pj_ti_0_d_sn" x1="8" y1="6" x2="483.20000000000005" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="0.48" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pj_ti_0_d_rm" x1="0" y1="6" x2="0" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.54"/>
+      <stop offset="0.45" stop-color="#d4d4d8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="pj_ti_0_d_hl" x1="28" y1="0" x2="852" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="0.82" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pj_ti_0_d_wl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3f3f46"/>
+      <stop offset="0.5" stop-color="#52525b"/>
+      <stop offset="1" stop-color="#71717a"/>
+    </linearGradient>
+    <linearGradient id="pj_ti_0_d_dt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a1a1aa"/>
+      <stop offset="1" stop-color="#e4e4e7"/>
+    </linearGradient>
+    <linearGradient id="pj_ti_0_d_pb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="pj_ti_0_d_pr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#d4d4d8" stop-opacity="0.20"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#pj_ti_0_d_sh)">
+    <rect x="8" y="6" width="864" height="110" rx="20" fill="#141418"/>
+  </g>
+  <g clip-path="url(#pj_ti_0_d_cl)">
+    <rect x="8" y="6" width="864" height="110" fill="#141418"/>
+    
+      <ellipse cx="118" cy="30" rx="150" ry="68" fill="#52525b" opacity="0.52" filter="url(#pj_ti_0_d_ob)"/>
+      <ellipse cx="457" cy="104" rx="170" ry="70" fill="#71717a" opacity="0.42" filter="url(#pj_ti_0_d_ob)"/>
+      <ellipse cx="782" cy="38" rx="145" ry="68" fill="#3b82f6" opacity="0.22" filter="url(#pj_ti_0_d_ob)"/>
+      <ellipse cx="632" cy="98" rx="120" ry="56" fill="#27272a" opacity="0.50" filter="url(#pj_ti_0_d_ob)"/>
+    <rect x="8" y="6" width="864" height="110" fill="url(#pj_ti_0_d_fr)"/>
+    <rect x="8" y="6" width="864" height="110" fill="url(#pj_ti_0_d_sn)"/>
+  </g>
+  <rect x="8.5" y="6.5" width="863" height="109" rx="19.5" fill="none" stroke="url(#pj_ti_0_d_rm)" stroke-width="1"/>
+  <line x1="28" y1="7.2" x2="852" y2="7.2" stroke="url(#pj_ti_0_d_hl)" stroke-width="1" stroke-linecap="round"/>
+  <g transform="translate(30, 37)">
+    <rect width="48" height="48" rx="14" fill="url(#pj_ti_0_d_wl)"/>
+    <rect x="0.5" y="0.5" width="47" height="47" rx="13.5" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+    
+      <circle cx="24" cy="24" r="10.5" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-dasharray="48 18" stroke-linecap="round" transform="rotate(140 24 24)"/>
+      <path d="M24 24 L30 18" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="24" cy="24" r="2.2" fill="#ffffff"/>
+      <path d="M18 32 H30" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" opacity="0.85"/>
+  </g>
+
+  <text x="98" y="39" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#fafafa">jmeter-ai-agent</text>
+  <g transform="translate(246, 23)">
+    <rect x="0.5" y="0.5" width="85" height="22" rx="11" fill="url(#pj_ti_0_d_pb)" stroke="url(#pj_ti_0_d_pr)" stroke-width="1"/>
+    <text x="43.0" y="15" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#a1a1aa">MCP Server</text>
+  </g>
+  <g transform="translate(340, 23)">
+    <rect x="0.5" y="0.5" width="121" height="22" rx="11" fill="url(#pj_ti_0_d_pb)" stroke="url(#pj_ti_0_d_pr)" stroke-width="1"/>
+    <text x="61.0" y="15" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#a1a1aa">JMeter &amp; LLM SSE</text>
+  </g>
+  <g transform="translate(470, 23)">
+    <rect x="0.5" y="0.5" width="93" height="22" rx="11" fill="url(#pj_ti_0_d_pb)" stroke="url(#pj_ti_0_d_pr)" stroke-width="1"/>
+    <text x="47.0" y="15" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#a1a1aa">FactValidator</text>
+  </g>
+
+  <text x="98" y="66" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#d4d4d8">Headless MCP load-testing &amp; evidence backend for AI agents and CI — Apache JMeter,</text>
+  <text x="98" y="88" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#d4d4d8">LLM SSE benchmarks (TTFT/TPOT), policy guardrails, and deterministic FactValidator.</text>
+
+  <g transform="translate(814, 45)">
+    <circle cx="16" cy="16" r="15.5" fill="url(#pj_ti_0_d_pb)" stroke="url(#pj_ti_0_d_pr)" stroke-width="1"/>
+    <path d="M12 20 L20 12 M13.5 12 H20 V18.5" fill="none" stroke="#e4e4e7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

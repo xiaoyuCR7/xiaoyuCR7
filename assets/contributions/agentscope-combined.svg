@@ -1,11 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="117" height="32" viewBox="0 0 117 32" role="img" aria-labelledby="t"><defs><linearGradient id="gA" x1="0" y1="0" x2="32" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#24124a"/><stop offset="1" stop-color="#6a2380"/></linearGradient><linearGradient id="gB" x1="0" y1="0" x2="85" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6a2380"/><stop offset="1" stop-color="#c2255c"/></linearGradient></defs>
-  <title id="t">agentscope contribution</title>
-  <g>
-    <path d="M3 0H32V32H3Q0 32 0 29V3Q0 0 3 0Z" fill="url(#gA)" />
-  <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAEq0lEQVR4nO2W32tbZRjHn/fknHZsuCbbhSDOpSB4IdIM/NHCxFQEJwrN8EJvxBYriDdmf0HTey/ineDQZFduOJsKimKxp+1qi14su/FuNqCId0lbZ5cm7/v4fd8k9ZyTZD1pUMbIB56+z/u+yXk/ffKe9xxB9zkDwX4ZCPbLQLBfHmxB5ydOKKa4fE4U0O1IdJmju3fkFEuRoDpFSVFJKC7JN+w8pg9FII6M2ORlNHEeF6No27C+4zmuc5oUR0liQCEkI3RLFaFEVr0VmUevKwJxJOwNTkpBy0jJEnTRW0VdtW3JC5BIBqQQyM1YI4RUuZPsXKrMiApG2jiyYLN6SWrgooqTaA1iWS1AIqUFGsE+KdPXrRlDrqjAM85F9NoQiJ7xVq/FMNPo3QlRiqxySilC9RiLY6IloXMdwb7OMWYpMSPfsXMUQCB6BtUroJlCHIALfaTGRVrcwJzEnF7YCOhArmg7UrdS6JGs1TOkxAuNOR2Yl7TIs46Z94Lr9saxDY5XBW0h9cO0whMiCcGbWCxhFkVlkJuwWZyrvSqK6PVEz4LWBudY0NtIfQimeTUhMhCsQGzECEJMB46VefVKJENHoCfBrtUj2h4ZpnjlnKiIdXYhhZ+P/63gdfU1S/6QLjsu9UhPgodVj4C1zllW9IER05Jo+Zo2BYJK+JOlE1aesp2PlSChBcNUDzlFb+IM/IuKqN7ZA8GrTUEvgnKxGn9azjlr6HUltGCY6rWw13AMSSrgCTICUaJr/AcrfgSZD5t5+5ndO98MH+f33VzM/INBQgmGrZ4XZ50T9X3OoYJj5KpN/pPGMdzGE3t33dNciw4N0WQnyVCC1ib2FWFfBRAdqudFP/J2lErznnidvuLHUMWTGPZxZn//xpl69Tw75G7kY5MY8iEQ98TsqSpt6RThpWv1OhH5nF+TS3IW6RTigGYFk2zjaWTRKKpYIg+HCmLvZbD35pAahKLfTxXrtx92a/LRhapFQzhNHNwIEbydDJEbGabFb0v+RXy8x3GqqxS+kbaZos/u7GI/0IgWhMz8j1diGfKAse54qxf5m4unCvK29Ys8jT6N/bB3i2xK4cJn8fMQWr0Q6RxtEeLZh47RYqHYvq80yVQ5ui9oFdd4Cp8334dMb4KWrp6kN61V/k3+ql7CUIs8XbanCVw4UZ6WDmWxwAgWM4ImkEOygjYHgbz7c6yIEcPzL5enMJdVNt4l9eecxuchE17QVG+XluiqfJyrWNyLHRmlj0WJmlyIluOQLKgI7li9mA4sGMwhVYRUotX3zukWMuEFrS/4Ei/LuTY54hU8spIUIBUvR3er5KKKY76Fm4Fx05pAfjDXytGGvklM9a7L73F2PY1uAJ6EoEsdMJISL68OJLGgWbgZIQTzG1di0xSgoyC9W5/G69NnyAJ0rp4XLbljNSS9Ut4cMg2pZgiHbjkOJVG9CmZ8dBPcgmCc2uhePS+pRDm6vef5uRHITWsCuUdwZeg4pTrJaQTCz2wtSUQZCiJwdHzipJGF5sUny2mckdOQ8FVTB/orODdza1/GcnQP2gX/I5Lny0lIkQ53KeZSSP43waMyEOyXgWC/DAT75R+Om2BHK4AK+AAAAABJRU5ErkJggg==" x="6" y="6" width="20" height="20" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 146 46" width="146" height="46" role="img" aria-label="AgentScope contribution">
+  <defs>
+    <filter id="ct_ti_3_d_sh" x="-12%" y="-24%" width="124%" height="156%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="ct_ti_3_d_ob" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <clipPath id="ct_ti_3_d_cl">
+      <rect x="5" y="3" width="136" height="38" rx="13"/>
+    </clipPath>
+    <linearGradient id="ct_ti_3_d_fr" x1="0" y1="3" x2="0" y2="41" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.17"/>
+      <stop offset="0.52" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#e4e4e7" stop-opacity="0.09"/>
+    </linearGradient>
+    <linearGradient id="ct_ti_3_d_sn" x1="5" y1="3" x2="79.80000000000001" y2="41" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="0.48" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ct_ti_3_d_rm" x1="0" y1="3" x2="0" y2="41" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.54"/>
+      <stop offset="0.45" stop-color="#d4d4d8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="ct_ti_3_d_hl" x1="18" y1="0" x2="128" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="0.82" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ct_ti_3_d_wl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3f3f46"/>
+      <stop offset="0.5" stop-color="#52525b"/>
+      <stop offset="1" stop-color="#71717a"/>
+    </linearGradient>
+    <linearGradient id="ct_ti_3_d_dt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a1a1aa"/>
+      <stop offset="1" stop-color="#e4e4e7"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#ct_ti_3_d_sh)">
+    <rect x="5" y="3" width="136" height="38" rx="13" fill="#141418"/>
   </g>
-  <g transform="translate(32,0)">
-    <path d="M0 0H82Q85 0 85 3V29Q85 32 82 32H0Z" fill="url(#gB)" />
-  <text x="4" y="21" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ffffff">AgentScope</text>
+  <g clip-path="url(#ct_ti_3_d_cl)">
+    <rect x="5" y="3" width="136" height="38" fill="#141418"/>
+    
+      <circle cx="29" cy="12" r="24" fill="#52525b" opacity="0.50" filter="url(#ct_ti_3_d_ob)"/>
+      <circle cx="81" cy="32" r="20" fill="#71717a" opacity="0.40" filter="url(#ct_ti_3_d_ob)"/>
+      <circle cx="124" cy="15" r="24" fill="#3b82f6" opacity="0.22" filter="url(#ct_ti_3_d_ob)"/>
+    <rect x="5" y="3" width="136" height="38" fill="url(#ct_ti_3_d_fr)"/>
+    <rect x="5" y="3" width="136" height="38" fill="url(#ct_ti_3_d_sn)"/>
   </g>
+  <rect x="5.5" y="3.5" width="135" height="37" rx="12.5" fill="none" stroke="url(#ct_ti_3_d_rm)" stroke-width="1"/>
+  <line x1="18" y1="4.2" x2="128" y2="4.2" stroke="url(#ct_ti_3_d_hl)" stroke-width="1" stroke-linecap="round"/>
+  <g transform="translate(11, 9)">
+    <rect width="26" height="26" rx="8" fill="url(#ct_ti_3_d_wl)"/>
+    <rect x="0.5" y="0.5" width="25" height="25" rx="7.5" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAEq0lEQVR4nO2W32tbZRjHn/fknHZsuCbbhSDOpSB4IdIM/NHCxFQEJwrN8EJvxBYriDdmf0HTey/ineDQZFduOJsKimKxp+1qi14su/FuNqCId0lbZ5cm7/v4fd8k9ZyTZD1pUMbIB56+z/u+yXk/ffKe9xxB9zkDwX4ZCPbLQLBfHmxB5ydOKKa4fE4U0O1IdJmju3fkFEuRoDpFSVFJKC7JN+w8pg9FII6M2ORlNHEeF6No27C+4zmuc5oUR0liQCEkI3RLFaFEVr0VmUevKwJxJOwNTkpBy0jJEnTRW0VdtW3JC5BIBqQQyM1YI4RUuZPsXKrMiApG2jiyYLN6SWrgooqTaA1iWS1AIqUFGsE+KdPXrRlDrqjAM85F9NoQiJ7xVq/FMNPo3QlRiqxySilC9RiLY6IloXMdwb7OMWYpMSPfsXMUQCB6BtUroJlCHIALfaTGRVrcwJzEnF7YCOhArmg7UrdS6JGs1TOkxAuNOR2Yl7TIs46Z94Lr9saxDY5XBW0h9cO0whMiCcGbWCxhFkVlkJuwWZyrvSqK6PVEz4LWBudY0NtIfQimeTUhMhCsQGzECEJMB46VefVKJENHoCfBrtUj2h4ZpnjlnKiIdXYhhZ+P/63gdfU1S/6QLjsu9UhPgodVj4C1zllW9IER05Jo+Zo2BYJK+JOlE1aesp2PlSChBcNUDzlFb+IM/IuKqN7ZA8GrTUEvgnKxGn9azjlr6HUltGCY6rWw13AMSSrgCTICUaJr/AcrfgSZD5t5+5ndO98MH+f33VzM/INBQgmGrZ4XZ50T9X3OoYJj5KpN/pPGMdzGE3t33dNciw4N0WQnyVCC1ib2FWFfBRAdqudFP/J2lErznnidvuLHUMWTGPZxZn//xpl69Tw75G7kY5MY8iEQ98TsqSpt6RThpWv1OhH5nF+TS3IW6RTigGYFk2zjaWTRKKpYIg+HCmLvZbD35pAahKLfTxXrtx92a/LRhapFQzhNHNwIEbydDJEbGabFb0v+RXy8x3GqqxS+kbaZos/u7GI/0IgWhMz8j1diGfKAse54qxf5m4unCvK29Ys8jT6N/bB3i2xK4cJn8fMQWr0Q6RxtEeLZh47RYqHYvq80yVQ5ui9oFdd4Cp8334dMb4KWrp6kN61V/k3+ql7CUIs8XbanCVw4UZ6WDmWxwAgWM4ImkEOygjYHgbz7c6yIEcPzL5enMJdVNt4l9eecxuchE17QVG+XluiqfJyrWNyLHRmlj0WJmlyIluOQLKgI7li9mA4sGMwhVYRUotX3zukWMuEFrS/4Ei/LuTY54hU8spIUIBUvR3er5KKKY76Fm4Fx05pAfjDXytGGvklM9a7L73F2PY1uAJ6EoEsdMJISL68OJLGgWbgZIQTzG1di0xSgoyC9W5/G69NnyAJ0rp4XLbljNSS9Ut4cMg2pZgiHbjkOJVG9CmZ8dBPcgmCc2uhePS+pRDm6vef5uRHITWsCuUdwZeg4pTrJaQTCz2wtSUQZCiJwdHzipJGF5sUny2mckdOQ8FVTB/orODdza1/GcnQP2gX/I5Lny0lIkQ53KeZSSP43waMyEOyXgWC/DAT75R+Om2BHK4AK+AAAAABJRU5ErkJggg==" x="4" y="4" width="18" height="18" />
+  </g>
+  <text x="45" y="26.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#fafafa">AgentScope</text>
 </svg>

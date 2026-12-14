@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 198" width="880" height="198" role="img" aria-label="AI Agent Engineer · Core Agent Engineering Skills">
+  <defs>
+    <filter id="sk_ti_l_sh" x="-12%" y="-24%" width="124%" height="156%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#334155" flood-opacity="0.14"/>
+    </filter>
+    <filter id="sk_ti_l_ob" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="32"/>
+    </filter>
+    <clipPath id="sk_ti_l_cl">
+      <rect x="8" y="6" width="864" height="180" rx="22"/>
+    </clipPath>
+    <linearGradient id="sk_ti_l_fr" x1="0" y1="6" x2="0" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.78"/>
+      <stop offset="0.52" stop-color="#fafbfc" stop-opacity="0.60"/>
+      <stop offset="1" stop-color="#f1f4f8" stop-opacity="0.70"/>
+    </linearGradient>
+    <linearGradient id="sk_ti_l_sn" x1="8" y1="6" x2="483.20000000000005" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="0.48" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sk_ti_l_rm" x1="0" y1="6" x2="0" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="0.45" stop-color="#cbd5e1" stop-opacity="0.64"/>
+      <stop offset="1" stop-color="#e2e8f0" stop-opacity="0.56"/>
+    </linearGradient>
+    <linearGradient id="sk_ti_l_hl" x1="30" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="0.82" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sk_ti_l_wl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="0.5" stop-color="#475569"/>
+      <stop offset="1" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="sk_ti_l_dt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#475569"/>
+      <stop offset="1" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="sk_ti_l_pb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#eef1f5" stop-opacity="0.68"/>
+    </linearGradient>
+    <linearGradient id="sk_ti_l_pr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#cbd5e1" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#sk_ti_l_sh)">
+    <rect x="8" y="6" width="864" height="180" rx="22" fill="#f6f7f9"/>
+  </g>
+  <g clip-path="url(#sk_ti_l_cl)">
+    <rect x="8" y="6" width="864" height="180" fill="#f6f7f9"/>
+    
+      <ellipse cx="173" cy="30" rx="150" ry="68" fill="#94a3b8" opacity="0.30" filter="url(#sk_ti_l_ob)"/>
+      <ellipse cx="430" cy="174" rx="170" ry="70" fill="#cbd5e1" opacity="0.34" filter="url(#sk_ti_l_ob)"/>
+      <ellipse cx="755" cy="38" rx="145" ry="68" fill="#93c5fd" opacity="0.22" filter="url(#sk_ti_l_ob)"/>
+      <ellipse cx="632" cy="168" rx="120" ry="56" fill="#a1a1aa" opacity="0.26" filter="url(#sk_ti_l_ob)"/>
+    <rect x="8" y="6" width="864" height="180" fill="url(#sk_ti_l_fr)"/>
+    <rect x="8" y="6" width="864" height="180" fill="url(#sk_ti_l_sn)"/>
+  </g>
+  <rect x="8.5" y="6.5" width="863" height="179" rx="21.5" fill="none" stroke="url(#sk_ti_l_rm)" stroke-width="1"/>
+  <line x1="30" y1="7.2" x2="850" y2="7.2" stroke="url(#sk_ti_l_hl)" stroke-width="1" stroke-linecap="round"/>
+  <circle cx="40" cy="40" r="6" fill="url(#sk_ti_l_dt)"/>
+  <circle cx="40" cy="40" r="10" fill="url(#sk_ti_l_dt)" opacity="0.22"/>
+  <text x="58" y="45.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#111827">AI Agent Engineer · Student at University</text>
+
+  <g transform="translate(658, 25)">
+    <rect x="0.5" y="0.5" width="84" height="29" rx="14.5" fill="url(#sk_ti_l_pb)" stroke="url(#sk_ti_l_pr)" stroke-width="1"/>
+    <circle cx="15" cy="15" r="4" fill="#475569"/>
+    <text x="26" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Python</text>
+  </g>
+  <g transform="translate(750, 25)">
+    <rect x="0.5" y="0.5" width="100" height="29" rx="14.5" fill="url(#sk_ti_l_pb)" stroke="url(#sk_ti_l_pr)" stroke-width="1"/>
+    <circle cx="15" cy="15" r="4" fill="#94a3b8"/>
+    <text x="26" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#111827">TypeScript</text>
+  </g>
+
+  <line x1="30" y1="68" x2="850" y2="68" stroke="#475569" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="32" y="91" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#6b7280">CORE AGENT ENGINEERING SKILLS</text>
+  <g transform="translate(32, 104)">
+    <rect x="0.5" y="0.5" width="167" height="29" rx="14.5" fill="url(#sk_ti_l_pb)" stroke="url(#sk_ti_l_pr)" stroke-width="1"/>
+    <text x="84.0" y="19.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#374151">Sandboxed execution</text>
+  </g>
+  <g transform="translate(210, 104)">
+    <rect x="0.5" y="0.5" width="183" height="29" rx="14.5" fill="url(#sk_ti_l_pb)" stroke="url(#sk_ti_l_pr)" stroke-width="1"/>
+    <text x="92.0" y="19.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#374151">Tool &amp; function calling</text>
+  </g>
+  <g transform="translate(404, 104)">
+    <rect x="0.5" y="0.5" width="189" height="29" rx="14.5" fill="url(#sk_ti_l_pb)" stroke="url(#sk_ti_l_pr)" stroke-width="1"/>
+    <text x="95.0" y="19.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#374151">Hooks &amp; permission tiers</text>
+  </g>
+  <g transform="translate(604, 104)">
+    <rect x="0.5" y="0.5" width="131" height="29" rx="14.5" fill="url(#sk_ti_l_pb)" stroke="url(#sk_ti_l_pr)" stroke-width="1"/>
+    <text x="66.0" y="19.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#374151">Execution audit</text>
+  </g>
+  <g transform="translate(746, 104)">
+    <rect x="0.5" y="0.5" width="111" height="29" rx="14.5" fill="url(#sk_ti_l_pb)" stroke="url(#sk_ti_l_pr)" stroke-width="1"/>
+    <text x="56.0" y="19.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#374151">Agent evals</text>
+  </g>
+  <g transform="translate(32, 142)">
+    <rect x="0.5" y="0.5" width="135" height="29" rx="14.5" fill="url(#sk_ti_l_pb)" stroke="url(#sk_ti_l_pr)" stroke-width="1"/>
+    <text x="68.0" y="19.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#374151">MCP integration</text>
+  </g>
+  <g transform="translate(178, 142)">
+    <rect x="0.5" y="0.5" width="161" height="29" rx="14.5" fill="url(#sk_ti_l_pb)" stroke="url(#sk_ti_l_pr)" stroke-width="1"/>
+    <text x="81.0" y="19.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#374151">Multi-agent handoff</text>
+  </g>
+  <g transform="translate(350, 142)">
+    <rect x="0.5" y="0.5" width="103" height="29" rx="14.5" fill="url(#sk_ti_l_pb)" stroke="url(#sk_ti_l_pr)" stroke-width="1"/>
+    <text x="52.0" y="19.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#374151">Local-first</text>
+  </g>
+  <g transform="translate(464, 142)">
+    <rect x="0.5" y="0.5" width="121" height="29" rx="14.5" fill="url(#sk_ti_l_pb)" stroke="url(#sk_ti_l_pr)" stroke-width="1"/>
+    <text x="61.0" y="19.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#374151">Observability</text>
+  </g>
+</svg>

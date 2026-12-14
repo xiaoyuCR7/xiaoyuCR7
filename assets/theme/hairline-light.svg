@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="260" height="3" viewBox="0 0 260 3"><defs><linearGradient id="h" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8b5cf6"/><stop offset="0.6" stop-color="#c956dd"/><stop offset="1" stop-color="#e5467f" stop-opacity="0"/></linearGradient></defs><rect width="260" height="3" rx="1.5" fill="url(#h)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 6" width="880" height="6" aria-hidden="true">
+  <defs>
+    <linearGradient id="hl_ti_l" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#475569" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#475569" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#64748b" stop-opacity="0.75"/>
+      <stop offset="0.75" stop-color="#94a3b8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#94a3b8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="2" width="880" height="2" rx="1" fill="url(#hl_ti_l)"/>
+</svg>

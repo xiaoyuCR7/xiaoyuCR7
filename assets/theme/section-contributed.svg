@@ -1,1 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="130" height="30" viewBox="0 0 130 30" role="img" aria-label="Contributed to"><defs><linearGradient id="p" x1="0" y1="0" x2="130" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#24124a"/><stop offset="0.55" stop-color="#6a2380"/><stop offset="1" stop-color="#c2255c"/></linearGradient></defs><rect x="0.5" y="0.5" width="129" height="29" rx="8" fill="url(#p)" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1"/><text x="15" y="20" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="13.5" font-weight="700">Contributed to</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 44" width="168" height="44" role="img" aria-label="Contributed to">
+  <defs>
+    <filter id="sp_ti_d_sh" x="-12%" y="-24%" width="124%" height="156%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="sp_ti_d_ob" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <clipPath id="sp_ti_d_cl">
+      <rect x="6" y="3" width="156" height="34" rx="15"/>
+    </clipPath>
+    <linearGradient id="sp_ti_d_fr" x1="0" y1="3" x2="0" y2="37" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.17"/>
+      <stop offset="0.52" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#e4e4e7" stop-opacity="0.09"/>
+    </linearGradient>
+    <linearGradient id="sp_ti_d_sn" x1="6" y1="3" x2="91.80000000000001" y2="37" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="0.48" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sp_ti_d_rm" x1="0" y1="3" x2="0" y2="37" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.54"/>
+      <stop offset="0.45" stop-color="#d4d4d8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="sp_ti_d_hl" x1="21" y1="0" x2="147" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="0.82" stop-color="#ffffff" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sp_ti_d_wl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3f3f46"/>
+      <stop offset="0.5" stop-color="#52525b"/>
+      <stop offset="1" stop-color="#71717a"/>
+    </linearGradient>
+    <linearGradient id="sp_ti_d_dt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a1a1aa"/>
+      <stop offset="1" stop-color="#e4e4e7"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#sp_ti_d_sh)">
+    <rect x="6" y="3" width="156" height="34" rx="15" fill="#141418"/>
+  </g>
+  <g clip-path="url(#sp_ti_d_cl)">
+    <rect x="6" y="3" width="156" height="34" fill="#141418"/>
+    
+      <circle cx="46" cy="11" r="22" fill="#52525b" opacity="0.50" filter="url(#sp_ti_d_ob)"/>
+      <circle cx="93" cy="29" r="18" fill="#71717a" opacity="0.40" filter="url(#sp_ti_d_ob)"/>
+      <circle cx="143" cy="13" r="22" fill="#3b82f6" opacity="0.22" filter="url(#sp_ti_d_ob)"/>
+    <rect x="6" y="3" width="156" height="34" fill="url(#sp_ti_d_fr)"/>
+    <rect x="6" y="3" width="156" height="34" fill="url(#sp_ti_d_sn)"/>
+  </g>
+  <rect x="6.5" y="3.5" width="155" height="33" rx="14.5" fill="none" stroke="url(#sp_ti_d_rm)" stroke-width="1"/>
+  <line x1="21" y1="4.2" x2="147" y2="4.2" stroke="url(#sp_ti_d_hl)" stroke-width="1" stroke-linecap="round"/>
+  <circle cx="22" cy="20.0" r="4.5" fill="url(#sp_ti_d_dt)"/>
+  <circle cx="22" cy="20.0" r="8" fill="url(#sp_ti_d_dt)" opacity="0.22"/>
+  <text x="34" y="24.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#fafafa">Contributed to</text>
+</svg>

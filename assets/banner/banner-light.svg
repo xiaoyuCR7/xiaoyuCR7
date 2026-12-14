@@ -1,38 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 200" width="880" height="200" role="img" aria-label="Hi, I'm Evan — Sandboxing · Permission Tiers · Agent Evals · MCP">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 228" width="880" height="228" role="img" aria-label="Hi, I'm Evan — Sandboxing · Permission Tiers · Agent Evals · MCP">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#9775fa"/>
-      <stop offset="0.5" stop-color="#cc5de8"/>
-      <stop offset="1" stop-color="#f06595"/>
+    <filter id="hb_sh" x="-6%" y="-12%" width="112%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#334155" flood-opacity="0.14"/>
+    </filter>
+    <filter id="hg_sh" x="-10%" y="-18%" width="120%" height="145%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#1e293b" flood-opacity="0.22"/>
+    </filter>
+    <filter id="hg_bl" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <clipPath id="hb_cl">
+      <rect x="8" y="6" width="864" height="210" rx="24"/>
+    </clipPath>
+    <clipPath id="hg_cl">
+      <rect x="110" y="32" width="660" height="146" rx="22"/>
+    </clipPath>
+    <linearGradient id="g" x1="8" y1="6" x2="872" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#475569"/>
+      <stop offset="0.5" stop-color="#64748b"/>
+      <stop offset="1" stop-color="#94a3b8"/>
     </linearGradient>
     <pattern id="cells" width="16" height="16" patternUnits="userSpaceOnUse">
       <rect x="2" y="2" width="12" height="12" rx="2.5" fill="#ffffff"/>
     </pattern>
     <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0.55" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.52" stop-color="#fff" stop-opacity="0"/>
       <stop offset="1" stop-color="#fff" stop-opacity="1"/>
     </linearGradient>
-    <mask id="cellMask"><rect width="880" height="200" fill="url(#fade)"/></mask>
+    <mask id="cellMask"><rect x="8" y="6" width="864" height="210" fill="url(#fade)"/></mask>
     <clipPath id="waveFront">
-      <path d="M0,150 Q110,125 220,150 T440,150 T660,150 T880,150 T1100,150 T1320,150 T1540,150 T1760,150 L1760,0 L0,0 Z">
+      <path d="M0,172 Q110,148 220,172 T440,172 T660,172 T880,172 T1100,172 T1320,172 T1540,172 T1760,172 L1760,0 L0,0 Z">
         <animateTransform attributeName="transform" type="translate" from="0 0" to="-440 0" dur="9s" repeatCount="indefinite"/>
       </path>
     </clipPath>
     <clipPath id="waveBack">
-      <path d="M-440,162 Q-330,182 -220,162 T0,162 T220,162 T440,162 T660,162 T880,162 T1100,162 T1320,162 L1320,0 L-440,0 Z">
+      <path d="M-440,182 Q-330,202 -220,182 T0,182 T220,182 T440,182 T660,182 T880,182 T1100,182 T1320,182 L1320,0 L-440,0 Z">
         <animateTransform attributeName="transform" type="translate" from="0 0" to="440 0" dur="13s" repeatCount="indefinite"/>
       </path>
     </clipPath>
+    <linearGradient id="hg_fr" x1="0" y1="32" x2="0" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.46"/>
+      <stop offset="0.5" stop-color="#fdf8ff" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="hg_sn" x1="110" y1="32" x2="440.0" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hg_rm" x1="0" y1="32" x2="0" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="hg_hl" x1="132" y1="0" x2="748" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#ffffff" stop-opacity="0.88"/>
+      <stop offset="0.8" stop-color="#ffffff" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="ht_sh" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2.5" flood-color="#1e293b" flood-opacity="0.30"/>
+    </filter>
   </defs>
 
-  <g clip-path="url(#waveBack)" opacity="0.35"><rect width="880" height="200" fill="url(#g)"/></g>
-  <g clip-path="url(#waveFront)">
-    <rect width="880" height="200" fill="url(#g)"/>
-    <rect width="880" height="200" fill="url(#cells)" opacity="0.10" mask="url(#cellMask)"/>
+  <g filter="url(#hb_sh)">
+    <rect x="8" y="6" width="864" height="210" rx="24" fill="#64748b"/>
+  </g>
+  <g clip-path="url(#hb_cl)">
+    <g clip-path="url(#waveBack)" opacity="0.36"><rect x="8" y="6" width="864" height="210" fill="url(#g)"/></g>
+    <g clip-path="url(#waveFront)">
+      <rect x="8" y="6" width="864" height="210" fill="url(#g)"/>
+      <circle cx="190" cy="60" r="95" fill="#f1f5f9" opacity="0.36" filter="url(#hg_bl)"/>
+      <circle cx="710" cy="145" r="105" fill="#dbeafe" opacity="0.36" filter="url(#hg_bl)"/>
+      <rect x="8" y="6" width="864" height="210" fill="url(#cells)" opacity="0.11" mask="url(#cellMask)"/>
+    </g>
+    <rect x="8.5" y="6.5" width="863" height="209" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1"/>
   </g>
 
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#ffffff" text-anchor="middle">
-    <text x="440" y="80" font-size="50" font-weight="700" letter-spacing="0.5">Hi, I'm Evan</text>
-    <text x="440" y="114" font-size="18" font-weight="500" opacity="0.92" letter-spacing="1">Sandboxing · Permission Tiers · Agent Evals · MCP</text>
+  <g filter="url(#hg_sh)">
+    <rect x="110" y="32" width="660" height="146" rx="22" fill="url(#hg_fr)"/>
+  </g>
+  <g clip-path="url(#hg_cl)">
+    <ellipse cx="260" cy="54" rx="130" ry="50" fill="#ffffff" opacity="0.22" filter="url(#hg_bl)"/>
+    <ellipse cx="630" cy="163" rx="140" ry="50" fill="#93c5fd" opacity="0.18" filter="url(#hg_bl)"/>
+    <rect x="110" y="32" width="660" height="146" fill="url(#hg_sn)"/>
+  </g>
+  <rect x="110.5" y="32.5" width="659" height="145" rx="21.5" fill="none" stroke="url(#hg_rm)" stroke-width="1.1"/>
+  <line x1="132" y1="33.2" x2="748" y2="33.2" stroke="url(#hg_hl)" stroke-width="1.2" stroke-linecap="round"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" fill="#ffffff" text-anchor="middle" filter="url(#ht_sh)">
+    <text x="440" y="96" font-size="46" font-weight="700" letter-spacing="-0.4">Hi, I'm Evan</text>
+    <text x="440" y="136" font-size="16.5" font-weight="500" opacity="0.95" letter-spacing="0.9">Sandboxing · Permission Tiers · Agent Evals · MCP</text>
   </g>
 </svg>

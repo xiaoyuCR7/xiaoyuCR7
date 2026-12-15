@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 46" width="112" height="46" role="img" aria-label="Goose contribution">
+  <defs>
+    <filter id="ct_ti_10_l_sh" x="-12%" y="-24%" width="124%" height="156%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#334155" flood-opacity="0.14"/>
+    </filter>
+    <filter id="ct_ti_10_l_ob" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <clipPath id="ct_ti_10_l_cl">
+      <rect x="5" y="3" width="102" height="38" rx="13"/>
+    </clipPath>
+    <linearGradient id="ct_ti_10_l_fr" x1="0" y1="3" x2="0" y2="41" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.78"/>
+      <stop offset="0.52" stop-color="#fafbfc" stop-opacity="0.60"/>
+      <stop offset="1" stop-color="#f1f4f8" stop-opacity="0.70"/>
+    </linearGradient>
+    <linearGradient id="ct_ti_10_l_sn" x1="5" y1="3" x2="55.6" y2="41" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="0.48" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ct_ti_10_l_rm" x1="0" y1="3" x2="0" y2="41" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.98"/>
+      <stop offset="0.45" stop-color="#cbd5e1" stop-opacity="0.64"/>
+      <stop offset="1" stop-color="#e2e8f0" stop-opacity="0.56"/>
+    </linearGradient>
+    <linearGradient id="ct_ti_10_l_hl" x1="18" y1="0" x2="94" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="0.82" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ct_ti_10_l_wl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="0.5" stop-color="#475569"/>
+      <stop offset="1" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="ct_ti_10_l_dt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#475569"/>
+      <stop offset="1" stop-color="#94a3b8"/>
+    </linearGradient>
+  </defs>
+  <g filter="url(#ct_ti_10_l_sh)">
+    <rect x="5" y="3" width="102" height="38" rx="13" fill="#f6f7f9"/>
+  </g>
+  <g clip-path="url(#ct_ti_10_l_cl)">
+    <rect x="5" y="3" width="102" height="38" fill="#f6f7f9"/>
+    
+      <circle cx="26" cy="12" r="24" fill="#94a3b8" opacity="0.32" filter="url(#ct_ti_10_l_ob)"/>
+      <circle cx="64" cy="32" r="20" fill="#cbd5e1" opacity="0.28" filter="url(#ct_ti_10_l_ob)"/>
+      <circle cx="96" cy="15" r="24" fill="#93c5fd" opacity="0.22" filter="url(#ct_ti_10_l_ob)"/>
+    <rect x="5" y="3" width="102" height="38" fill="url(#ct_ti_10_l_fr)"/>
+    <rect x="5" y="3" width="102" height="38" fill="url(#ct_ti_10_l_sn)"/>
+  </g>
+  <rect x="5.5" y="3.5" width="91" height="37" rx="12.5" fill="none" stroke="url(#ct_ti_10_l_rm)" stroke-width="1"/>
+  <line x1="18" y1="4.2" x2="94" y2="4.2" stroke="url(#ct_ti_10_l_hl)" stroke-width="1" stroke-linecap="round"/>
+  <g transform="translate(11, 9)">
+    <rect width="26" height="26" rx="8" fill="url(#ct_ti_10_l_wl)"/>
+    <rect x="0.5" y="0.5" width="25" height="25" rx="7.5" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1"/>
+    <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAFH0lEQVR4nO2YXUxTZxjHn7cftIWiR2VmaNQKLMDMRmHhYgalvXHeLBKSXbjEeLhZ2M1GZrzbRbu4O4zsZsZ9yGFuIWabliy7cSTtdqHZwFFuliyZWzVLBovFw+cq9Jyz//u29APaivRgvPAXTs/znPPy5P/+34+eU0ZPOc8ElktJgb4x2RdpVyJHx+V3LVYa0jU6nXuOtCoqmm0pBQX6JmQvaeTRybiOBiGDqIsZFDUYeTNnfp2xKJqXh0Gq1cKi4bbBH5Gtg+HIg4vTNWMC4ROFd5zZWA9GJa/T6wT6x3pOaEwPIXziQEyMWVkrRKpIBbiWhc85nRlhhFvG3U8m6cBbLYhS/HYmTC+e9yNKYWFw8RVFoTQMRx6d46evG5hzCAXJ+WW69+kkqbenyFnrpvr32smxx407m2Px9xmqatyJqAgGC/7UrgQoTZ5A3225TzeMCwgz3Dk/RhpE7j3ZDJHTNP39H9T21eu4s0WUFDghS0bSCPNVilTw65vf0aF+f8a1m75hOhw5icgcaiqkKYfFkUAoOFRZ9/n7db3nEAryBRZwcDM8X1FDx3d1ICJqqNxPbmslohQNrv1UbcvmBQgyxgKUJl9gAQcfFy7us+YPMiKi0Sh5vdlyIyMj1NnZSZIkkaqqpCgKdXV1kcfjEXk4HL7U3d3di6YChiODGQ52bG+jDxveQUQ0MDAgxEUiEQoEAiKXZVmcAwXyQOoIsq128OpL/cI5j8eTcSoUCpHP5yMPrvGci+LO8Q7EYjFx34N7uBZkRQWa4CDniNQm5uDq3PNWN+FzwwRZUYEmOLgRWt35gnM7sNMuDZ3Y7ZcpTb5Akxwsh+fsOz/6tuVCH0JBvkCTHWxwadhmdMxLHdnGiC+zobMHh2VKky/QJAfdVoPO1S9Ra3US2eMRUe0R/46v/QgFDEcGsxw8vmuFauHaMgoxG5ETgk/VZL4sSnIt7rh3Me66PNqoBJGuEWiSgxxe2F6FT/xxjm1bprO1S4hKc+W+k76IO/nz4dAPzYqc/vcUZjnIwSsB2VzZ8k5dpzPTfyJajyTZsR9uR5QVCNTRJmVHtgIw1UFUFg6mOexeoeDeRUSlyRE4AoFd2QrADAe9bg37Wmpx3FF1Wkpo9NBqoTce/IMrhcl18Jv7jqlLcdfPXBxSyhdogoM9tQ9J3rOxBVGILV/FuQJjsSVxPIpcB0sL3AIHb87b6eXKpNgbN0JpgSY42Io5+EKVRrcSdmJJnaawETYmFinBLNS+NIt4Aa3yyXXwatyhXo67em40KiGkawSa4CBn7RazCt8Lj21fphY4Wgy+iq/MOBVDp6HRZiUiqnDn+LsoP5frIMcOcQwiC1FoP8x1kAtMbzOpfRCivBA1iLd6P+kkl+sgRpLslaLfBal3aNS/b6HonMwRGHU7yM8wrFzUIC6ojCzDeO971SBj0w5abYyson5xjszP0NGFGUQpijgIKXh4NfvXhGLzbxX+jXJqV4IanBqy9Vz810XXHjgQ0QhGIyAqdY7LUbjWgtAUis3BKotBX9bNFR3eRY1R791qmlqxzGJ4PaGDCkYViHmo4ec0Mg4gLRv0nOxOlMZ5FS7u7d3/0WtYxYXg4j6GezfmKmbxJNOHJxmFAKqkgEgJi6QLi8xDKfhEaEILFXMhRsVg5GFEmY7tc+pSbYUmJSFTNVily0bJbTY90eFe+Rsik0tJJiV0JqGpwEA35shiu7Vgn/xr2fKL20kD3DncEqD2080zgeXyP9anVpBnSAxgAAAAAElFTkSuQmCC" x="4" y="4" width="18" height="18" />
+  </g>
+  <text x="45" y="26.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#111827">Goose</text>
+</svg>

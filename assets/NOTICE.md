@@ -11,3 +11,4 @@ Project logos belong to their respective owners and are used only to identify th
 - Orca: `resources/build/icon.png` from [stablyai/orca](https://github.com/stablyai/orca)
 - DeepEval: `icon.svg` from the official [deepeval.com](https://deepeval.com/) website
 - promptfoo: `logo-panda.svg` from the official [promptfoo.dev](https://www.promptfoo.dev/) website
+- Goose: `documentation/static/img/logo.svg` from [aaif-goose/goose](https://github.com/aaif-goose/goose)

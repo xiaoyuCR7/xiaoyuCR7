@@ -52,8 +52,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xiaoyuCR7/xiaoyuCR7/output/github-contribution-grid-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/xiaoyuCR7/xiaoyuCR7/output/github-contribution-grid-snake.svg" width="100%" alt="Snake animation of Evan's GitHub contribution graph">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xiaoyuCR7/xiaoyuCR7/output/github-contribution-grid-snake-dark.svg?v=2">
+    <img src="https://raw.githubusercontent.com/xiaoyuCR7/xiaoyuCR7/output/github-contribution-grid-snake.svg?v=2" width="100%" alt="Snake animation of Evan's GitHub contribution graph">
   </picture>
 </p>
 

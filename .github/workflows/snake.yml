@@ -29,8 +29,105 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#334155&color_dots=#f1f5f9,#dbeafe,#93c5fd,#64748b,#334155
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#60a5fa&color_dots=#18181b,#27272a,#3f3f46,#52525b,#60a5fa
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#2563eb&color_dots=#f1f5f9,#dbeafe,#93c5fd,#64748b,#334155
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#38bdf8&color_dots=#18181b,#27272a,#3f3f46,#52525b,#60a5fa
+
+      - name: Polish snake gradient, radius, and glow
+        run: |
+          python3 - << 'EOF'
+          import re
+          from pathlib import Path
+
+          configs = [
+              (
+                  Path("dist/github-contribution-grid-snake.svg"),
+                  "snakeGradLight",
+                  "snakeGlowLight",
+                  "#2563eb",
+                  "#60a5fa",
+                  """<filter id="snakeGlowLight" x="-40%" y="-40%" width="180%" height="180%">
+                    <feDropShadow dx="0" dy="1" stdDeviation="1.1" flood-color="#2563eb" flood-opacity="0.28"/>
+                  </filter>""",
+              ),
+              (
+                  Path("dist/github-contribution-grid-snake-dark.svg"),
+                  "snakeGradDark",
+                  "snakeGlowDark",
+                  "#38bdf8",
+                  "#60a5fa",
+                  """<filter id="snakeGlowDark" x="-50%" y="-50%" width="200%" height="200%">
+                    <feGaussianBlur stdDeviation="1.8" result="blur"/>
+                    <feMerge>
+                      <feMergeNode in="blur"/>
+                      <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                  </filter>""",
+              ),
+          ]
+
+          for path, grad_id, filt_id, c_head, c_tail, filter_xml in configs:
+              svg = path.read_text(encoding="utf-8")
+
+              defs = (
+                  f'<defs>'
+                  f'<linearGradient id="{grad_id}" x1="0%" y1="0%" x2="100%" y2="100%">'
+                  f'<stop offset="0%" stop-color="{c_head}"/>'
+                  f'<stop offset="100%" stop-color="{c_tail}"/>'
+                  f'</linearGradient>'
+                  f'{filter_xml}'
+                  f'</defs>'
+              )
+
+              # Override snake fill CSS variable to gradient and round segments smoothly
+              svg = re.sub(
+                  r"--cs:\s*#[0-9a-fA-F]{3,8}\s*;",
+                  f"--cs: url(#{grad_id});",
+                  svg,
+              )
+
+              def style_snake_rect(m: re.Match) -> str:
+                  tag = m.group(0)
+                  # Make snake segments noticeably rounder
+                  if re.search(r'\brx="[^"]*"', tag):
+                      tag = re.sub(r'\brx="[^"]*"', 'rx="4.2"', tag)
+                  else:
+                      tag = tag.replace("<rect ", '<rect rx="4.2" ', 1)
+                  if re.search(r'\bry="[^"]*"', tag):
+                      tag = re.sub(r'\bry="[^"]*"', 'ry="4.2"', tag)
+                  else:
+                      tag = tag.replace("<rect ", '<rect ry="4.2" ', 1)
+                  if 'filter=' not in tag:
+                      tag = tag.replace("<rect ", f'<rect filter="url(#{filt_id})" ', 1)
+                  # Subtle taper opacity from head (s0) to tail
+                  cm = re.search(r'class="[^"]*\bs(\d+)\b[^"]*"', tag)
+                  if cm:
+                      idx = int(cm.group(1))
+                      opacity = max(0.45, round(1.0 - idx * 0.14, 2))
+                      if 'opacity=' in tag:
+                          tag = re.sub(r'\bopacity="[^"]*"', f'opacity="{opacity}"', tag)
+                      else:
+                          tag = tag.replace("<rect ", f'<rect opacity="{opacity}" ', 1)
+                  return tag
+
+              svg = re.sub(
+                  r'<rect\b[^>]*class="[^"]*\bs(?:\s|\d|\")[^"]*"[^>]*/>',
+                  style_snake_rect,
+                  svg,
+              )
+
+              # Inject defs right after the opening <svg ...> tag
+              svg = re.sub(r'(<svg\b[^>]*>)', r'\1' + defs, svg, count=1)
+
+              # Also soften inline snake class rule fill just in case
+              svg = re.sub(
+                  r'(\.s\s*\{[^}]*?)fill:\s*var\(--cs\)\s*;',
+                  rf'\1fill: url(#{grad_id});',
+                  svg,
+              )
+
+              path.write_text(svg, encoding="utf-8")
+              print(f"Polished {path}")
+          EOF
 
       - name: Upload generated SVGs
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1

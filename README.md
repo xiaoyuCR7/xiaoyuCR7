@@ -52,6 +52,13 @@
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xiaoyuCR7/xiaoyuCR7/output/recent-shipping.svg">
+    <img src="https://raw.githubusercontent.com/xiaoyuCR7/xiaoyuCR7/output/recent-shipping-light.svg" width="880" alt="Recent Shipping — Latest merged PRs and releases by Evan">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xiaoyuCR7/xiaoyuCR7/output/github-contribution-grid-snake-dark.svg?v=3">
     <img src="https://raw.githubusercontent.com/xiaoyuCR7/xiaoyuCR7/output/github-contribution-grid-snake.svg?v=3" width="100%" alt="Snake animation of Evan's GitHub contribution graph">
   </picture>

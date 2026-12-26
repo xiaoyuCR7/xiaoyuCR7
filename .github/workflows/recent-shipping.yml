@@ -1,0 +1,56 @@
+name: Update Recent Shipping card
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 2 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/generate_recent_shipping.py'
+      - '.github/workflows/recent-shipping.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: recent-shipping
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Generate and publish Recent Shipping SVGs
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate dark and light SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_recent_shipping.py --out-dir dist
+
+      - name: Publish to output branch without wiping sibling SVGs
+        run: |
+          set -euo pipefail
+          git fetch origin output
+          git checkout -B output origin/output
+          cp dist/recent-shipping.svg dist/recent-shipping-light.svg .
+          git config [invalid URL] "github-actions[bot]"
+          git config [invalid URL] "41898282+github-actions[bot]@users.noreply.github.com"
+          git add recent-shipping.svg recent-shipping-light.svg
+          if git diff --cached --quiet; then
+            echo "No changes to Recent Shipping SVGs."
+          else
+            git commit -m "chore: update recent shipping card"
+            git push origin output
+          fi

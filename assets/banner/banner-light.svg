@@ -52,10 +52,10 @@
       <stop offset="1" stop-color="#ffffff" stop-opacity="0.45"/>
     </linearGradient>
     <linearGradient id="hg_hl" x1="132" y1="0" x2="748" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="0.2" stop-color="#ffffff" stop-opacity="0.88"/>
-      <stop offset="0.8" stop-color="#ffffff" stop-opacity="0.88"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#93c5fd" stop-opacity="0.88"/>
+      <stop offset="0.8" stop-color="#93c5fd" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
     </linearGradient>
     <filter id="ht_sh" x="-10%" y="-20%" width="120%" height="150%">
       <feDropShadow dx="0" dy="1.5" stdDeviation="2.5" flood-color="#1e293b" flood-opacity="0.30"/>
@@ -81,7 +81,7 @@
   </g>
   <g clip-path="url(#hg_cl)">
     <ellipse cx="260" cy="54" rx="130" ry="50" fill="#ffffff" opacity="0.22" filter="url(#hg_bl)"/>
-    <ellipse cx="630" cy="163" rx="140" ry="50" fill="#93c5fd" opacity="0.18" filter="url(#hg_bl)"/>
+    <ellipse cx="630" cy="163" rx="140" ry="50" fill="#60a5fa" opacity="0.20" filter="url(#hg_bl)"/>
     <rect x="110" y="32" width="660" height="146" fill="url(#hg_sn)"/>
   </g>
   <rect x="110.5" y="32.5" width="659" height="145" rx="21.5" fill="none" stroke="url(#hg_rm)" stroke-width="1.1"/>

@@ -192,12 +192,12 @@ def render_svg(items: list[dict], user: str, updated_str: str, theme: str) -> st
         desc_col = "#a1a1aa"
         date_col = "#71717a"
         footer_col = "#71717a"
-        pulse_col = "#34d399"
-        pr_bg = "#3b82f6"
-        pr_bg_op = "0.18"
+        pulse_col = "#60a5fa"
+        pr_bg = "#60a5fa"
+        pr_bg_op = "0.14"
         pr_stroke = "#60a5fa"
         pr_stroke_op = "0.38"
-        pr_fg = "#93c5fd"
+        pr_fg = "#60a5fa"
         rel_bg = "#10b981"
         rel_bg_op = "0.18"
         rel_stroke = "#34d399"
@@ -251,12 +251,12 @@ def render_svg(items: list[dict], user: str, updated_str: str, theme: str) -> st
         desc_col = "#475569"
         date_col = "#64748b"
         footer_col = "#64748b"
-        pulse_col = "#10b981"
-        pr_bg = "#dbeafe"
-        pr_bg_op = "0.85"
-        pr_stroke = "#93c5fd"
-        pr_stroke_op = "0.75"
-        pr_fg = "#1d4ed8"
+        pulse_col = "#2563eb"
+        pr_bg = "#2563eb"
+        pr_bg_op = "0.08"
+        pr_stroke = "#2563eb"
+        pr_stroke_op = "0.28"
+        pr_fg = "#2563eb"
         rel_bg = "#d1fae5"
         rel_bg_op = "0.85"
         rel_stroke = "#6ee7b7"
@@ -325,10 +325,10 @@ def render_svg(items: list[dict], user: str, updated_str: str, theme: str) -> st
       {rm_stops}
     </linearGradient>
     <linearGradient id="{p}_hl" x1="28" y1="0" x2="852" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="0.18" stop-color="#ffffff" stop-opacity="{hl_op}"/>
-      <stop offset="0.82" stop-color="#ffffff" stop-opacity="{hl_op}"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0" stop-color="{'#60a5fa' if dark else '#2563eb'}" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#93c5fd" stop-opacity="{'0.46' if dark else '0.82'}"/>
+      <stop offset="0.82" stop-color="#93c5fd" stop-opacity="{'0.46' if dark else '0.82'}"/>
+      <stop offset="1" stop-color="{'#60a5fa' if dark else '#2563eb'}" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="{p}_pb" x1="0" y1="0" x2="0" y2="1">
       {pb_stops}

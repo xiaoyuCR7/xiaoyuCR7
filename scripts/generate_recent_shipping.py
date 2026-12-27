@@ -60,33 +60,70 @@ def truncate(text: str, max_len: int) -> str:
     return text[: max_len - 1].rstrip() + "…"
 
 
-def fetch_merged_prs(user: str, token: str | None, limit: int = 20) -> list[dict]:
-    q = urllib.parse.quote(f"author:{user} type:pr is:merged is:public")
-    url = f"{API_BASE}/search/issues?q={q}&sort=updated&order=desc&per_page={limit}"
-    data = api_get(url, token)
-    if not isinstance(data, dict):
-        return []
-    items = []
-    for pr in data.get("items", []):
-        repo_url = pr.get("repository_url", "")
-        parts = repo_url.rstrip("/").split("/")
-        repo = "/".join(parts[-2:]) if len(parts) >= 2 else repo_url
-        closed_at = parse_iso(pr.get("closed_at") or pr.get("updated_at"))
-        number = pr.get("number", "")
-        title = pr.get("title", "").strip()
-        items.append(
-            {
-                "kind": "pr",
-                "badge": "PR Merged",
-                "repo": repo,
-                "ref": f"#{number}" if number else "",
-                "title": title,
-                "dt": closed_at,
-                "url": pr.get("html_url", ""),
-            }
-        )
-    items.sort(key=lambda x: x["dt"], reverse=True)
-    return items
+def _parse_search_pr(pr: dict) -> dict | None:
+    html_url = pr.get("html_url") or ""
+    repo_url = pr.get("repository_url", "")
+    parts = repo_url.rstrip("/").split("/")
+    repo = "/".join(parts[-2:]) if len(parts) >= 2 else ""
+    number = pr.get("number")
+    if not repo or not number:
+        return None
+    closed_at = parse_iso(pr.get("closed_at") or pr.get("updated_at"))
+    return {
+        "kind": "pr",
+        "badge": "PR Merged",
+        "repo": repo,
+        "number": int(number),
+        "ref": f"#{number}",
+        "title": (pr.get("title") or "").strip(),
+        "dt": closed_at,
+        "url": html_url,
+    }
+
+
+def fetch_merged_prs(
+    user: str,
+    token: str | None,
+    limit: int = 100,
+    lookback_days: int = 14,
+    hydrate_top: int = 12,
+) -> list[dict]:
+    # Query 1: recent merges bounded by merged:>= to stay immune to bulk updated_at sweeps on older PRs
+    since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=lookback_days)).strftime("%Y-%m-%d")
+    queries = [
+        f"{API_BASE}/search/issues?q={urllib.parse.quote(f'author:{user} type:pr is:merged is:public merged:>={since}')}&sort=created&order=desc&per_page={limit}",
+        f"{API_BASE}/search/issues?q={urllib.parse.quote(f'author:{user} type:pr is:merged is:public')}&sort=updated&order=desc&per_page={limit}",
+    ]
+
+    by_key: dict[str, dict] = {}
+    for url in queries:
+        data = api_get(url, token)
+        if not isinstance(data, dict):
+            continue
+        for raw in data.get("items", []):
+            item = _parse_search_pr(raw)
+            if not item:
+                continue
+            key = item["url"] or f"{item['repo']}#{item['number']}"
+            prev = by_key.get(key)
+            if prev is None or item["dt"] > prev["dt"]:
+                by_key[key] = item
+
+    # Pre-rank candidates by closed_at desc, then resolve true merged_at for the top slice
+    candidates = sorted(by_key.values(), key=lambda x: x["dt"], reverse=True)
+    hydrated: list[dict] = []
+    for item in candidates[:hydrate_top]:
+        pr_detail = api_get(f"{API_BASE}/repos/{item['repo']}/pulls/{item['number']}", token)
+        if isinstance(pr_detail, dict):
+            if pr_detail.get("merged") is False:
+                continue
+            merged_at = pr_detail.get("merged_at")
+            if merged_at:
+                item["dt"] = parse_iso(merged_at)
+        hydrated.append(item)
+
+    hydrated.sort(key=lambda x: x["dt"], reverse=True)
+    return hydrated
 
 
 def fetch_releases(user: str, token: str | None) -> list[dict]:

@@ -91,4 +91,9 @@
   </g>
 
   <text x="30" y="225" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#64748b">Updated 2026-12-28 UTC  ·  github.com/xiaoyuCR7</text>
+  <g>
+    <circle cx="783" cy="221.3" r="4.8" fill="none" stroke="#64748b" stroke-width="1.15"/>
+    <path d="M783 218.5v2.8l2 1.2" fill="none" stroke="#64748b" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="850" y="225" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#64748b">09:56 UTC</text>
+  </g>
 </svg>

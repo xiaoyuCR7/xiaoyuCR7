@@ -177,7 +177,7 @@ def select_top_items(prs: list[dict], releases: list[dict], total: int = 4) -> l
     return selected
 
 
-def render_svg(items: list[dict], user: str, updated_str: str, theme: str) -> str:
+def render_svg(items: list[dict], user: str, updated_str: str, theme: str, updated_time_str: str = "") -> str:
     dark = theme == "dark"
     p = "rs_d" if dark else "rs_l"
 
@@ -339,6 +339,8 @@ def render_svg(items: list[dict], user: str, updated_str: str, theme: str) -> st
             f'  <text x="440" y="138" text-anchor="middle" font-family="{FONT_STACK}" font-size="13" fill="{desc_col}">No recent public activity found.</text>'
         )
 
+    if not updated_time_str:
+        updated_time_str = dt.datetime.now(dt.timezone.utc).strftime("%H:%M")
     rows_block = "\n".join(rows_svg)
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 248" width="880" height="248" role="img" aria-label="Recent Shipping — Latest merged PRs and releases by {html.escape(user)}">
@@ -407,6 +409,11 @@ def render_svg(items: list[dict], user: str, updated_str: str, theme: str) -> st
 {rows_block}
 
   <text x="30" y="225" font-family="{FONT_STACK}" font-size="10.8" font-weight="500" fill="{footer_col}">Updated {html.escape(updated_str)} UTC  ·  github.com/{html.escape(user)}</text>
+  <g>
+    <circle cx="783" cy="221.3" r="4.8" fill="none" stroke="{footer_col}" stroke-width="1.15"/>
+    <path d="M783 218.5v2.8l2 1.2" fill="none" stroke="{footer_col}" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="850" y="225" text-anchor="end" font-family="{FONT_STACK}" font-size="10.8" font-weight="500" fill="{footer_col}">{html.escape(updated_time_str)} UTC</text>
+  </g>
 </svg>
 '''
 
@@ -424,10 +431,12 @@ def main() -> int:
     prs = fetch_merged_prs(args.user, token)
     releases = fetch_releases(args.user, token)
     selected = select_top_items(prs, releases, total=4)
-    updated_str = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    updated_str = now_utc.strftime("%Y-%m-%d")
+    updated_time_str = now_utc.strftime("%H:%M")
 
-    dark_svg = render_svg(selected, args.user, updated_str, "dark")
-    light_svg = render_svg(selected, args.user, updated_str, "light")
+    dark_svg = render_svg(selected, args.user, updated_str, "dark", updated_time_str)
+    light_svg = render_svg(selected, args.user, updated_str, "light", updated_time_str)
 
     (out_dir / "recent-shipping.svg").write_text(dark_svg, encoding="utf-8")
     (out_dir / "recent-shipping-light.svg").write_text(light_svg, encoding="utf-8")

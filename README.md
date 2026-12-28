@@ -52,8 +52,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xiaoyuCR7/xiaoyuCR7/output/recent-shipping.svg?v=4">
-    <img src="https://raw.githubusercontent.com/xiaoyuCR7/xiaoyuCR7/output/recent-shipping-light.svg?v=4" width="880" alt="Recent Shipping — Latest merged PRs and releases by Evan">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xiaoyuCR7/xiaoyuCR7/output/recent-shipping.svg?v=5">
+    <img src="https://raw.githubusercontent.com/xiaoyuCR7/xiaoyuCR7/output/recent-shipping-light.svg?v=5" width="880" alt="Recent Shipping — Latest merged PRs and releases by Evan">
   </picture>
 </p>
 

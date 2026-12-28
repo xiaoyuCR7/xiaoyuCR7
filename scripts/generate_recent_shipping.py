@@ -396,8 +396,8 @@ def render_svg(items: list[dict], user: str, updated_str: str, theme: str) -> st
     </circle>
     <text x="51" y="41.5" font-family="{FONT_STACK}" font-size="16" font-weight="700" fill="{title_col}">Recent Shipping</text>
     <g transform="translate(184, 25)">
-      <rect x="0.5" y="0.5" width="114" height="21" rx="10.5" fill="url(#{p}_pb)" stroke="url(#{p}_pr)" stroke-width="1"/>
-      <text x="57.5" y="14.5" text-anchor="middle" font-family="{FONT_STACK}" font-size="10.5" font-weight="600" fill="{pill_text_col}">Auto-synced daily</text>
+      <rect x="0.5" y="0.5" width="134" height="21" rx="10.5" fill="url(#{p}_pb)" stroke="url(#{p}_pr)" stroke-width="1"/>
+      <text x="67" y="14.5" text-anchor="middle" font-family="{FONT_STACK}" font-size="10.5" font-weight="600" fill="{pill_text_col}">Auto-synced every 6h</text>
     </g>
     <text x="850" y="40" text-anchor="end" font-family="{FONT_STACK}" font-size="11.5" font-weight="500" fill="{footer_col}">Merges &amp; releases</text>
   </g>

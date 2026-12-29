@@ -31,11 +31,13 @@
     <clipPath id="waveFront">
       <path d="M0,172 Q110,148 220,172 T440,172 T660,172 T880,172 T1100,172 T1320,172 T1540,172 T1760,172 L1760,0 L0,0 Z">
         <animateTransform attributeName="transform" type="translate" from="0 0" to="-440 0" dur="9s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 -2.5;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="10s" repeatCount="indefinite"/>
       </path>
     </clipPath>
     <clipPath id="waveBack">
       <path d="M-440,182 Q-330,202 -220,182 T0,182 T220,182 T440,182 T660,182 T880,182 T1100,182 T1320,182 L1320,0 L-440,0 Z">
         <animateTransform attributeName="transform" type="translate" from="0 0" to="440 0" dur="13s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" additive="sum" values="0 0;0 2;0 0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="11s" repeatCount="indefinite"/>
       </path>
     </clipPath>
     <linearGradient id="hg_fr" x1="0" y1="32" x2="0" y2="178" gradientUnits="userSpaceOnUse">
@@ -60,30 +62,27 @@
     <filter id="ht_sh" x="-10%" y="-20%" width="120%" height="150%">
       <feDropShadow dx="0" dy="1.5" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.42"/>
     </filter>
-    <linearGradient id="rp_grad_d" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.42"/>
-      <stop offset="32%" stop-color="#7dd3fc" stop-opacity="0.88"/>
-      <stop offset="52%" stop-color="#e0f2fe" stop-opacity="0.98"/>
-      <stop offset="76%" stop-color="#7dd3fc" stop-opacity="0.72"/>
-      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.35"/>
-    </linearGradient>
-    <filter id="rp_soft" x="-15%" y="-35%" width="130%" height="170%">
-      <feGaussianBlur stdDeviation="1.0"/>
-    </filter>
-    <filter id="rp_glint" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="2.0"/>
-    </filter>
   </defs>
 
   <g filter="url(#hb_sh)">
     <rect x="8" y="6" width="864" height="210" rx="24" fill="#3f3f46"/>
   </g>
   <g clip-path="url(#hb_cl)">
-    <g clip-path="url(#waveBack)" opacity="0.42"><rect x="8" y="6" width="864" height="210" fill="url(#g)"/></g>
+    <g clip-path="url(#waveBack)" opacity="0.42">
+      <animate attributeName="opacity" values="0.38;0.50;0.38" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="10s" repeatCount="indefinite"/>
+      <rect x="8" y="6" width="864" height="210" fill="url(#g)"/>
+    </g>
     <g clip-path="url(#waveFront)">
       <rect x="8" y="6" width="864" height="210" fill="url(#g)"/>
-      <circle cx="190" cy="60" r="95" fill="#71717a" opacity="0.45" filter="url(#hg_bl)"/>
-      <circle cx="710" cy="145" r="105" fill="#60a5fa" opacity="0.35" filter="url(#hg_bl)"/>
+      <circle cx="190" cy="60" r="95" fill="#71717a" opacity="0.45" filter="url(#hg_bl)">
+        <animate attributeName="opacity" values="0.38;0.54;0.38" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="10.5s" repeatCount="indefinite"/>
+        <animate attributeName="cx" values="190;202;190" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="10.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="710" cy="145" r="105" fill="#60a5fa" opacity="0.35" filter="url(#hg_bl)">
+        <animate attributeName="opacity" values="0.28;0.46;0.28" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="9.5s" repeatCount="indefinite"/>
+        <animate attributeName="cx" values="710;696;710" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="9.5s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="145;138;145" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="9.5s" repeatCount="indefinite"/>
+      </circle>
       <rect x="8" y="6" width="864" height="210" fill="url(#cells)" opacity="0.18" mask="url(#cellMask)"/>
     </g>
     <rect x="8.5" y="6.5" width="863" height="209" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
@@ -93,63 +92,17 @@
     <rect x="110" y="32" width="660" height="146" rx="22" fill="url(#hg_fr)"/>
   </g>
   <g clip-path="url(#hg_cl)">
-    <ellipse cx="260" cy="54" rx="130" ry="50" fill="#ffffff" opacity="0.10" filter="url(#hg_bl)"/>
-    <ellipse cx="630" cy="163" rx="140" ry="50" fill="#60a5fa" opacity="0.20" filter="url(#hg_bl)"/>
+    <ellipse cx="260" cy="54" rx="130" ry="50" fill="#ffffff" opacity="0.10" filter="url(#hg_bl)">
+      <animate attributeName="opacity" values="0.07;0.14;0.07" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="11s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="630" cy="163" rx="140" ry="50" fill="#60a5fa" opacity="0.20" filter="url(#hg_bl)">
+      <animate attributeName="opacity" values="0.14;0.28;0.14" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="630;616;630" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="9s" repeatCount="indefinite"/>
+    </ellipse>
     <rect x="110" y="32" width="660" height="146" fill="url(#hg_sn)"/>
   </g>
   <rect x="110.5" y="32.5" width="659" height="145" rx="21.5" fill="none" stroke="url(#hg_rm)" stroke-width="1.1"/>
   <line x1="132" y1="33.2" x2="748" y2="33.2" stroke="url(#hg_hl)" stroke-width="1.2" stroke-linecap="round"/>
-
-  <g clip-path="url(#hb_cl)">
-    <g fill="none">
-      <ellipse cx="545" cy="195" rx="2" ry="0.8" fill="#7dd3fc" opacity="0" filter="url(#rp_glint)">
-        <animate attributeName="rx" values="2;14;14" keyTimes="0;0.075;1" dur="6s" begin="0s" repeatCount="indefinite"/>
-        <animate attributeName="ry" values="0.8;4.2;4.2" keyTimes="0;0.075;1" dur="6s" begin="0s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.78;0.32;0;0" keyTimes="0;0.022;0.048;0.075;1" dur="6s" begin="0s" repeatCount="indefinite"/>
-      </ellipse>
-      <ellipse cx="545" cy="195" rx="1.2" ry="0.5" fill="#e0f2fe" opacity="0">
-        <animate attributeName="rx" values="1.2;7.5;7.5" keyTimes="0;0.065;1" dur="6s" begin="0s" repeatCount="indefinite"/>
-        <animate attributeName="ry" values="0.5;2.4;2.4" keyTimes="0;0.065;1" dur="6s" begin="0s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.78;0.32;0;0" keyTimes="0;0.018;0.042;0.065;1" dur="6s" begin="0s" repeatCount="indefinite"/>
-      </ellipse>
-      <ellipse cx="545" cy="195" rx="4" ry="1" stroke="url(#rp_grad_d)" stroke-width="2.4" opacity="0" filter="url(#rp_soft)">
-        <animate attributeName="rx" values="5;215;215" keyTimes="0;0.62;1" calcMode="spline" keySplines="0.16 1 0.3 1;0 0 1 1" dur="6s" begin="0s" repeatCount="indefinite"/>
-        <animate attributeName="ry" values="1.4;54;54" keyTimes="0;0.62;1" calcMode="spline" keySplines="0.16 1 0.3 1;0 0 1 1" dur="6s" begin="0s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-width" values="3.0;0.9;0.9" keyTimes="0;0.62;1" dur="6s" begin="0s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.22;0.12;0.04;0;0" keyTimes="0;0.04;0.22;0.45;0.62;1" dur="6s" begin="0s" repeatCount="indefinite"/>
-      </ellipse>
-      <ellipse cx="545" cy="195" rx="4" ry="1" stroke="url(#rp_grad_d)" stroke-width="1.6" opacity="0">
-        <animate attributeName="rx" values="5;215;215" keyTimes="0;0.62;1" calcMode="spline" keySplines="0.16 1 0.3 1;0 0 1 1" dur="6s" begin="0s" repeatCount="indefinite"/>
-        <animate attributeName="ry" values="1.4;54;54" keyTimes="0;0.62;1" calcMode="spline" keySplines="0.16 1 0.3 1;0 0 1 1" dur="6s" begin="0s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-width" values="1.8;0.5;0.5" keyTimes="0;0.62;1" dur="6s" begin="0s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.42;0.24;0.08;0;0" keyTimes="0;0.04;0.22;0.45;0.62;1" dur="6s" begin="0s" repeatCount="indefinite"/>
-      </ellipse>
-      <ellipse cx="545" cy="195" rx="4" ry="1" stroke="url(#rp_grad_d)" stroke-width="2.4" opacity="0" filter="url(#rp_soft)">
-        <animate attributeName="rx" values="4;192;192" keyTimes="0;0.60;1" calcMode="spline" keySplines="0.16 1 0.3 1;0 0 1 1" dur="6s" begin="0.32s" repeatCount="indefinite"/>
-        <animate attributeName="ry" values="1.1;48;48" keyTimes="0;0.60;1" calcMode="spline" keySplines="0.16 1 0.3 1;0 0 1 1" dur="6s" begin="0.32s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-width" values="2.4;0.75;0.75" keyTimes="0;0.60;1" dur="6s" begin="0.32s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.16;0.09;0.03;0;0" keyTimes="0;0.04;0.21;0.43;0.60;1" dur="6s" begin="0.32s" repeatCount="indefinite"/>
-      </ellipse>
-      <ellipse cx="545" cy="195" rx="4" ry="1" stroke="url(#rp_grad_d)" stroke-width="1.6" opacity="0">
-        <animate attributeName="rx" values="4;192;192" keyTimes="0;0.60;1" calcMode="spline" keySplines="0.16 1 0.3 1;0 0 1 1" dur="6s" begin="0.32s" repeatCount="indefinite"/>
-        <animate attributeName="ry" values="1.1;48;48" keyTimes="0;0.60;1" calcMode="spline" keySplines="0.16 1 0.3 1;0 0 1 1" dur="6s" begin="0.32s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-width" values="1.5;0.45;0.45" keyTimes="0;0.60;1" dur="6s" begin="0.32s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.32;0.18;0.06;0;0" keyTimes="0;0.04;0.21;0.43;0.60;1" dur="6s" begin="0.32s" repeatCount="indefinite"/>
-      </ellipse>
-      <ellipse cx="545" cy="195" rx="4" ry="1" stroke="url(#rp_grad_d)" stroke-width="1.6" opacity="0">
-        <animate attributeName="rx" values="3.5;168;168" keyTimes="0;0.58;1" calcMode="spline" keySplines="0.16 1 0.3 1;0 0 1 1" dur="6s" begin="0.68s" repeatCount="indefinite"/>
-        <animate attributeName="ry" values="0.9;42;42" keyTimes="0;0.58;1" calcMode="spline" keySplines="0.16 1 0.3 1;0 0 1 1" dur="6s" begin="0.68s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-width" values="1.2;0.4;0.4" keyTimes="0;0.58;1" dur="6s" begin="0.68s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.23;0.13;0.04;0;0" keyTimes="0;0.04;0.20;0.42;0.58;1" dur="6s" begin="0.68s" repeatCount="indefinite"/>
-      </ellipse>
-      <ellipse cx="545" cy="195" rx="4" ry="1" stroke="url(#rp_grad_d)" stroke-width="1.6" opacity="0">
-        <animate attributeName="rx" values="3;142;142" keyTimes="0;0.55;1" calcMode="spline" keySplines="0.16 1 0.3 1;0 0 1 1" dur="6s" begin="1.08s" repeatCount="indefinite"/>
-        <animate attributeName="ry" values="0.8;35.5;35.5" keyTimes="0;0.55;1" calcMode="spline" keySplines="0.16 1 0.3 1;0 0 1 1" dur="6s" begin="1.08s" repeatCount="indefinite"/>
-        <animate attributeName="stroke-width" values="1.0;0.35;0.35" keyTimes="0;0.55;1" dur="6s" begin="1.08s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0;0.15;0.08;0.03;0;0" keyTimes="0;0.04;0.19;0.40;0.55;1" dur="6s" begin="1.08s" repeatCount="indefinite"/>
-      </ellipse>
-    </g>
-  </g>
 
   <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" fill="#ffffff" text-anchor="middle" filter="url(#ht_sh)">
     <text x="440" y="96" font-size="46" font-weight="700" letter-spacing="-0.4">Hi, I'm Evan</text>

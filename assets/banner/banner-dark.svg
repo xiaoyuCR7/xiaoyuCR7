@@ -73,6 +73,16 @@
       <circle cx="710" cy="145" r="105" fill="#60a5fa" opacity="0.35" filter="url(#hg_bl)"/>
       <rect x="8" y="6" width="864" height="210" fill="url(#cells)" opacity="0.18" mask="url(#cellMask)"/>
     </g>
+    <g fill="none" stroke="#60a5fa" stroke-width="1.2">
+      <circle cx="440" cy="105" r="68" opacity="0">
+        <animate attributeName="r" values="68;430" dur="6s" begin="0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+        <animate attributeName="opacity" values="0;0.28;0.14;0" keyTimes="0;0.18;0.55;1" dur="6s" begin="0s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="440" cy="105" r="68" opacity="0">
+        <animate attributeName="r" values="68;430" dur="6s" begin="3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1"/>
+        <animate attributeName="opacity" values="0;0.28;0.14;0" keyTimes="0;0.18;0.55;1" dur="6s" begin="3s" repeatCount="indefinite"/>
+      </circle>
+    </g>
     <rect x="8.5" y="6.5" width="863" height="209" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
   </g>
 

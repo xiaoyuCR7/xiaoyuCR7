@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner/banner-dark.svg">
-    <img src="./assets/banner/banner-light.svg" width="100%" alt="Hi, I'm Evan — Sandboxing · Permission Tiers · Agent Evals · MCP">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner/banner-dark.svg?v=2">
+    <img src="./assets/banner/banner-light.svg?v=2" width="100%" alt="Hi, I'm Evan — Sandboxing · Permission Tiers · Agent Evals · MCP">
   </picture>
 </p>
 

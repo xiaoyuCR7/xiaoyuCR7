@@ -65,21 +65,21 @@
     <rect x="28" y="66" width="824" height="31" rx="9" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
     <rect x="38" y="72" width="72" height="19" rx="9.5" fill="#60a5fa" fill-opacity="0.14" stroke="#60a5fa" stroke-opacity="0.38" stroke-width="1"/>
     <text x="74" y="85" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#60a5fa">PR Merged</text>
-    <text x="122" y="85.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a1a1aa"><tspan fill="#f4f4f5" font-weight="600">stablyai/orca</tspan> <tspan fill="#93c5fd" font-weight="600">#94405</tspan>  ·  fix(rate-limits): skip automated Cursor polls during a Retry-After h…</text>
+    <text x="122" y="85.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a1a1aa"><tspan fill="#f4f4f5" font-weight="600">stablyai/orca</tspan> <tspan fill="#93c5fd" font-weight="600">#95213</tspan>  ·  fix(acp): treat cancelled and aborted OpenCode child statuses as end…</text>
     <text x="838" y="85.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#71717a">Dec 30</text>
   </g>
   <g>
     <rect x="28" y="103" width="824" height="31" rx="9" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
     <rect x="38" y="109" width="72" height="19" rx="9.5" fill="#60a5fa" fill-opacity="0.14" stroke="#60a5fa" stroke-opacity="0.38" stroke-width="1"/>
     <text x="74" y="122" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#60a5fa">PR Merged</text>
-    <text x="122" y="122.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a1a1aa"><tspan fill="#f4f4f5" font-weight="600">bytedance/deer-flow</tspan> <tspan fill="#93c5fd" font-weight="600">#9930</tspan>  ·  fix(guardrails): catch RecursionError in TypeSafe preflight and…</text>
+    <text x="122" y="122.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a1a1aa"><tspan fill="#f4f4f5" font-weight="600">stablyai/orca</tspan> <tspan fill="#93c5fd" font-weight="600">#95907</tspan>  ·  fix(checks): keep &quot;Fix with AI&quot; on startup_failure and stale checks…</text>
     <text x="838" y="122.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#71717a">Dec 30</text>
   </g>
   <g>
     <rect x="28" y="140" width="824" height="31" rx="9" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
     <rect x="38" y="146" width="72" height="19" rx="9.5" fill="#60a5fa" fill-opacity="0.14" stroke="#60a5fa" stroke-opacity="0.38" stroke-width="1"/>
     <text x="74" y="159" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#60a5fa">PR Merged</text>
-    <text x="122" y="159.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a1a1aa"><tspan fill="#f4f4f5" font-weight="600">stablyai/orca</tspan> <tspan fill="#93c5fd" font-weight="600">#94064</tspan>  ·  fix(usage): label mistral-vibe and opencode-go stale-token as Sign-i…</text>
+    <text x="122" y="159.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a1a1aa"><tspan fill="#f4f4f5" font-weight="600">promptfoo/promptfoo</tspan> <tspan fill="#93c5fd" font-weight="600">#13283</tspan>  ·  fix(providers): drain orphan tool spans on Claude Agent SDK st…</text>
     <text x="838" y="159.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#71717a">Dec 30</text>
   </g>
   <g>
@@ -94,6 +94,6 @@
   <g>
     <circle cx="783" cy="221.3" r="4.8" fill="none" stroke="#71717a" stroke-width="1.15"/>
     <path d="M783 218.5v2.8l2 1.2" fill="none" stroke="#71717a" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="850" y="225" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#71717a">06:49 UTC</text>
+    <text x="850" y="225" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#71717a">19:43 UTC</text>
   </g>
 </svg>

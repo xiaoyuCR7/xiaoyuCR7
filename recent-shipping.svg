@@ -65,22 +65,22 @@
     <rect x="28" y="66" width="824" height="31" rx="9" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
     <rect x="38" y="72" width="72" height="19" rx="9.5" fill="#60a5fa" fill-opacity="0.14" stroke="#60a5fa" stroke-opacity="0.38" stroke-width="1"/>
     <text x="74" y="85" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#60a5fa">PR Merged</text>
-    <text x="122" y="85.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a1a1aa"><tspan fill="#f4f4f5" font-weight="600">stablyai/orca</tspan> <tspan fill="#93c5fd" font-weight="600">#101598</tspan>  ·  fix(skills): match each search word in Skills catalog filter</text>
-    <text x="838" y="85.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#71717a">Jan 1</text>
+    <text x="122" y="85.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a1a1aa"><tspan fill="#f4f4f5" font-weight="600">stablyai/orca</tspan> <tspan fill="#93c5fd" font-weight="600">#102934</tspan>  ·  fix(dashboard): match each search word in Agents board search</text>
+    <text x="838" y="85.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#71717a">Jan 2</text>
   </g>
   <g>
     <rect x="28" y="103" width="824" height="31" rx="9" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
     <rect x="38" y="109" width="72" height="19" rx="9.5" fill="#60a5fa" fill-opacity="0.14" stroke="#60a5fa" stroke-opacity="0.38" stroke-width="1"/>
     <text x="74" y="122" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#60a5fa">PR Merged</text>
-    <text x="122" y="122.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a1a1aa"><tspan fill="#f4f4f5" font-weight="600">stablyai/orca</tspan> <tspan fill="#93c5fd" font-weight="600">#101434</tspan>  ·  fix(cli): refuse --all-bots in bot set without --code-work or --que…</text>
-    <text x="838" y="122.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#71717a">Jan 1</text>
+    <text x="122" y="122.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a1a1aa"><tspan fill="#f4f4f5" font-weight="600">stablyai/orca</tspan> <tspan fill="#93c5fd" font-weight="600">#102926</tspan>  ·  fix(cmd-j): match each search word in palette filter option search</text>
+    <text x="838" y="122.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#71717a">Jan 2</text>
   </g>
   <g>
     <rect x="28" y="140" width="824" height="31" rx="9" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
     <rect x="38" y="146" width="72" height="19" rx="9.5" fill="#60a5fa" fill-opacity="0.14" stroke="#60a5fa" stroke-opacity="0.38" stroke-width="1"/>
     <text x="74" y="159" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#60a5fa">PR Merged</text>
-    <text x="122" y="159.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a1a1aa"><tspan fill="#f4f4f5" font-weight="600">stablyai/orca</tspan> <tspan fill="#93c5fd" font-weight="600">#101387</tspan>  ·  fix(omp): drop stale prompt and tool state on /clear session bounda…</text>
-    <text x="838" y="159.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#71717a">Jan 1</text>
+    <text x="122" y="159.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#a1a1aa"><tspan fill="#f4f4f5" font-weight="600">stablyai/orca</tspan> <tspan fill="#93c5fd" font-weight="600">#102883</tspan>  ·  fix(bots): match each search word in bot apps, MCP, and ACP catalog…</text>
+    <text x="838" y="159.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#71717a">Jan 2</text>
   </g>
   <g>
     <rect x="28" y="177" width="824" height="31" rx="9" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
@@ -90,10 +90,10 @@
     <text x="838" y="196.5" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#71717a">Dec 27</text>
   </g>
 
-  <text x="30" y="225" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#71717a">Updated 2027-01-01 UTC  ·  github.com/xiaoyuCR7</text>
+  <text x="30" y="225" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#71717a">Updated 2027-01-02 UTC  ·  github.com/xiaoyuCR7</text>
   <g>
     <circle cx="783" cy="221.3" r="4.8" fill="none" stroke="#71717a" stroke-width="1.15"/>
     <path d="M783 218.5v2.8l2 1.2" fill="none" stroke="#71717a" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="850" y="225" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#71717a">20:02 UTC</text>
+    <text x="850" y="225" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#71717a">06:45 UTC</text>
   </g>
 </svg>
